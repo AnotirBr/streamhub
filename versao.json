@@ -1,14 +1,14 @@
 {
- "versao": "3.7.0",
- "codigo": 22,
+ "versao": "3.7.1",
+ "codigo": 23,
  "apk": "https://streamhubtv.dpdns.org/StreamHub.apk",
  "webos": "https://streamhubtv.dpdns.org/StreamHub-LG.ipk",
  "data": "2026-12-06",
  "obrigatoria": false,
  "novidades": [
-  "Nova abertura animada do StreamHub TV, com som",
-  "Catálogo abre direto nos filtros, não na busca",
-  "Mais rápido em TVs antigas (modo leve automático)",
-  "Ativação pela página do site mais direta"
+  "Tela de filme renovada: elenco, direção, gênero e títulos parecidos",
+  "Botões de favorito mais claros",
+  "Abertura animada do StreamHub TV, com som",
+  "Catálogo e seleção pelo controle mais certeiros"
  ]
 }
