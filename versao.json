@@ -1,15 +1,14 @@
 {
- "versao": "3.6",
- "codigo": 18,
+ "versao": "3.6.2",
+ "codigo": 20,
  "apk": "https://streamhubtv.dpdns.org/StreamHub.apk",
  "webos": "https://streamhubtv.dpdns.org/StreamHub-LG.ipk",
- "data": "2026-11-15",
+ "data": "2026-12-06",
  "obrigatoria": false,
  "novidades": [
-  "Ativar a TV pelo celular com MAC e chave",
-  "Muito mais rápido em TV box simples",
-  "Jogos do dia na tela inicial",
-  "Modo leve automático",
-  "Pronto para o Android 16"
+  "Catálogo abre direto nos filtros, não na busca",
+  "Mais rápido em TVs antigas (modo leve automático)",
+  "Ativação pela página do site mais direta",
+  "Jogos do dia na tela inicial"
  ]
 }
